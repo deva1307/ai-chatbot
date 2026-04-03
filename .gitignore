@@ -23,4 +23,6 @@ dist-ssr
 *.sln
 *.sw?
 backend/.venv
+__pycache__/
+*.pyc
 
